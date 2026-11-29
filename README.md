@@ -148,7 +148,7 @@ The site opens in your browser. You can also open `dist/index.html` with the VS 
 
 ## Acknowledgements
 
-This portfolio is built on the [Personal](https://startbootstrap.com/theme/personal) theme by [Start Bootstrap](https://startbootstrap.com/), released under the MIT License, and customised with my own content, design changes and features.
+This portfolio is built by Mathusree, no license has been published yet.
 
 ---
 
